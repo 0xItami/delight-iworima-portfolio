@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "person": {
+    "name": "Delight Iworima",
+    "role": "Backend Engineer",
+    "experience_years": 7,
+    "location": "Zaria, Nigeria",
+    "github": "https://github.com/0xItami",
+    "summary": "Backend engineer focused on dependable APIs, clear application architecture, authentication, data flows and product systems."
+  },
+  "education": [
+    {
+      "institution": "Ahmadu Bello University, Zaria",
+      "programme": "Bachelor of Engineering in Computer Engineering",
+      "status": "In progress"
+    }
+  ],
+  "skills": {
+    "languages": ["JavaScript", "TypeScript", "PHP", "Python", "Solidity"],
+    "backend": ["Node.js", "FastAPI", "REST API design", "Authentication", "Application architecture"],
+    "data": ["PostgreSQL", "MySQL", "SQLAlchemy", "Data modelling", "Database migrations"],
+    "workflow": ["Git", "GitHub", "Debugging", "System integration", "Technical documentation"]
+  },
+  "selected_work": [
+    {
+      "id": "suntronbot",
+      "title": "SUNTRONbot",
+      "visibility": "private",
+      "status": "built",
+      "category": "Trading system",
+      "technology": ["Python", "python-telegram-bot", "TronPy", "SQLAlchemy", "MySQL"],
+      "description": "A Telegram trading system for TRON wallet and buy/sell workflows, configurable behaviour, transaction history and referrals."
+    },
+    {
+      "id": "bloodlink",
+      "title": "BloodLink",
+      "visibility": "private",
+      "status": "built",
+      "category": "Civic-health backend",
+      "technology": ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "JWT"],
+      "description": "An authenticated backend for publishing and browsing urgent blood requests with hospital, location, blood type and contact details."
+    },
+    {
+      "id": "trading-journal",
+      "title": "Trading Journal",
+      "visibility": "private",
+      "status": "in development",
+      "category": "Voice-first trading journal",
+      "technology": ["Python", "FastAPI", "JWT", "Pytest"],
+      "description": "An in-progress journal foundation with authentication, service boundaries, tests and a planned speech-to-structure workflow."
+    }
+  ],
+  "public_repositories": [
+    {
+      "title": "Sui Gold Rush",
+      "technology": "TypeScript",
+      "url": "https://github.com/0xItami/SuiGoldRush_FE"
+    },
+    {
+      "title": "University Shuttle Reservation",
+      "technology": "PHP",
+      "url": "https://github.com/0xItami/Uni-abuja-shuttle-reservation-system"
+    }
+  ],
+  "interests": [
+    "Systems thinking",
+    "Markets and trading tools",
+    "Blockchain products",
+    "Developer tooling",
+    "Technical reading",
+    "Practical experiments"
+  ]
+}
