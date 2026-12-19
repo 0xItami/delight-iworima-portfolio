@@ -1,73 +1,39 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "person": {
     "name": "Delight Iworima",
     "role": "Backend Engineer",
+    "focus": "Payment systems",
     "experience_years": 7,
-    "location": "Zaria, Nigeria",
+    "location": "Abuja, Nigeria",
+    "utc_offset": "+01:00",
     "github": "https://github.com/0xItami",
-    "summary": "Backend engineer focused on dependable APIs, clear application architecture, authentication, data flows and product systems."
+    "website": "https://delight-iworima.netlify.app/",
+    "open_to": ["Part-time contracts", "Monthly support"],
+    "summary": "Backend engineer with payment systems built for more than ten businesses, trading systems on Solana and TRON, and the smart contracts and APIs around them."
   },
-  "education": [
-    {
-      "institution": "Ahmadu Bello University, Zaria",
-      "programme": "Bachelor of Engineering in Computer Engineering",
-      "status": "In progress"
-    }
+  "experience": [
+    { "title": "Payment systems for local businesses", "role": "Independent backend engineer", "description": "Built the entire payment infrastructure for more than ten businesses." },
+    { "title": "LogBookie", "company": "DHO s.r.o.", "country": "Czech Republic", "role": "Backend developer", "description": "Over a year on a GPS vehicle tracking platform." },
+    { "title": "MintMe", "role": "Backend developer", "description": "One of the backend developers on the MintMe blockchain project." },
+    { "title": "Owujupe", "country": "Canada", "role": "Backend and Web3 developer", "description": "Backend development and smart contract integration." }
+  ],
+  "projects": [
+    { "title": "Dollarca", "public": false, "website": "https://dollarca.com", "status": "Launching soon", "description": "Gift cards and bill payments in one app." },
+    { "title": "Atlas", "public": true, "url": "https://github.com/0xItami/atlas", "repositories": ["https://github.com/0xItami/atlas", "https://github.com/0xItami/atlas-market-data", "https://github.com/0xItami/atlas-strategy-engine", "https://github.com/0xItami/atlas-execution", "https://github.com/0xItami/atlas-portfolio", "https://github.com/0xItami/atlas-web", "https://github.com/0xItami/atlas-infrastructure"], "technology": ["Python", "FastAPI", "PostgreSQL", "Redis", "Next.js", "TypeScript", "Docker"] },
+    { "title": "MyTenancyPlus", "public": true, "url": "https://github.com/0xItami/mytenancyplus", "technology": ["Python", "FastAPI", "PostgreSQL", "Redis", "React", "TypeScript"] },
+    { "title": "Kobo", "public": false, "demo": "https://kobo-demo.onrender.com", "technology": ["Node.js", "Express", "Fiber payment channels", "Claude"] },
+    { "title": "Gift card trading platforms", "public": false },
+    { "title": "SUNTRONbot", "public": false, "technology": ["Python", "SQLAlchemy", "MySQL"] },
+    { "title": "BloodLink", "public": false, "technology": ["Python", "FastAPI", "PostgreSQL"] },
+    { "title": "Sui Gold Rush", "public": false, "technology": ["Python"] }
   ],
   "skills": {
     "languages": ["JavaScript", "TypeScript", "PHP", "Python", "Solidity"],
-    "backend": ["Node.js", "FastAPI", "REST API design", "Authentication", "Application architecture"],
-    "data": ["PostgreSQL", "MySQL", "SQLAlchemy", "Data modelling", "Database migrations"],
-    "workflow": ["Git", "GitHub", "Debugging", "System integration", "Technical documentation"]
+    "backend": ["Node.js", "Express", "FastAPI", "Laravel", "REST APIs", "Webhooks"],
+    "data": ["PostgreSQL", "MySQL", "Redis", "SQLAlchemy", "Migrations"]
   },
-  "selected_work": [
-    {
-      "id": "suntronbot",
-      "title": "SUNTRONbot",
-      "visibility": "private",
-      "status": "built",
-      "category": "Trading system",
-      "technology": ["Python", "python-telegram-bot", "TronPy", "SQLAlchemy", "MySQL"],
-      "description": "A Telegram trading system for TRON wallet and buy/sell workflows, configurable behaviour, transaction history and referrals."
-    },
-    {
-      "id": "bloodlink",
-      "title": "BloodLink",
-      "visibility": "private",
-      "status": "built",
-      "category": "Civic-health backend",
-      "technology": ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "JWT"],
-      "description": "An authenticated backend for publishing and browsing urgent blood requests with hospital, location, blood type and contact details."
-    },
-    {
-      "id": "trading-journal",
-      "title": "Trading Journal",
-      "visibility": "private",
-      "status": "in development",
-      "category": "Voice-first trading journal",
-      "technology": ["Python", "FastAPI", "JWT", "Pytest"],
-      "description": "An in-progress journal foundation with authentication, service boundaries, tests and a planned speech-to-structure workflow."
-    }
-  ],
-  "public_repositories": [
-    {
-      "title": "Sui Gold Rush",
-      "technology": "TypeScript",
-      "url": "https://github.com/0xItami/SuiGoldRush_FE"
-    },
-    {
-      "title": "University Shuttle Reservation",
-      "technology": "PHP",
-      "url": "https://github.com/0xItami/Uni-abuja-shuttle-reservation-system"
-    }
-  ],
-  "interests": [
-    "Systems thinking",
-    "Markets and trading tools",
-    "Blockchain products",
-    "Developer tooling",
-    "Technical reading",
-    "Practical experiments"
+  "education": [
+    { "institution": "Ahmadu Bello University, Zaria", "programme": "B.Eng. Computer Engineering", "status": "Completed" }
   ]
 }

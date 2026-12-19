@@ -1,6 +1,37 @@
 [build]
   publish = "."
 
+# Addresses from the first version of the site
+[[redirects]]
+  from = "/about"
+  to = "/#about"
+  status = 301
+
+[[redirects]]
+  from = "/hobbies"
+  to = "/#about"
+  status = 301
+
+[[redirects]]
+  from = "/projects"
+  to = "/#work"
+  status = 301
+
+[[redirects]]
+  from = "/contact"
+  to = "/#contact"
+  status = 301
+
+[[redirects]]
+  from = "/skills"
+  to = "/cv.html#skills"
+  status = 301
+
+[[redirects]]
+  from = "/education"
+  to = "/cv.html#education"
+  status = 301
+
 [[headers]]
   for = "/*"
   [headers.values]
