@@ -260,6 +260,7 @@ section{scroll-margin-top:76px}
 .jobs-list li:last-child{padding-bottom:0;border-bottom:0}
 .jobs-list p{grid-column:1/-1;font-size:17px;color:var(--soft)}
 .jobs-list .post{color:var(--ink);font-weight:700}
+.when{font-weight:500;white-space:nowrap}
 @media screen and (max-width:560px){[aria-labelledby="education"] li{grid-template-columns:minmax(0,1fr)}[aria-labelledby="education"] .pill{justify-self:start}}
 .pill,.skills li{padding:5px 13px;border:1.5px solid var(--ink);border-radius:999px;font-size:15px;line-height:1.6;font-weight:700;white-space:nowrap}
 .skills{display:grid;gap:26px}

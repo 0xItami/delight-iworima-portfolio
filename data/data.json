@@ -13,10 +13,10 @@
     "summary": "Backend engineer with payment systems built for more than ten businesses, trading systems on Solana and TRON, and the smart contracts and APIs around them."
   },
   "experience": [
-    { "title": "Payment systems for local businesses", "role": "Independent backend engineer", "description": "Built the entire payment infrastructure for more than ten businesses." },
-    { "title": "LogBookie", "company": "DHO s.r.o.", "country": "Czech Republic", "role": "Backend developer", "description": "Over a year on a GPS vehicle tracking platform." },
-    { "title": "MintMe", "role": "Backend developer", "description": "One of the backend developers on the MintMe blockchain project." },
-    { "title": "Owujupe", "country": "Canada", "role": "Backend and Web3 developer", "description": "Backend development and smart contract integration." }
+    { "title": "Payment systems for local businesses", "role": "Independent developer", "period": "2019-09 to present", "description": "Built the entire payment infrastructure for more than ten businesses." },
+    { "title": "LogBookie", "company": "DHO s.r.o.", "period": "2022-06 to 2023-12", "country": "Czech Republic", "role": "Backend developer", "description": "Over a year on a GPS vehicle tracking platform." },
+    { "title": "MintMe", "period": "2022-08 to 2023", "role": "Backend developer", "description": "One of the backend developers on the MintMe blockchain project." },
+    { "title": "Owujupe", "period": "2024", "country": "Canada", "role": "Backend and Web3 developer", "description": "Backend development and smart contract integration." }
   ],
   "projects": [
     { "title": "Dollarca", "public": false, "website": "https://dollarca.com", "status": "Launching soon", "description": "Gift cards and bill payments in one app." },
