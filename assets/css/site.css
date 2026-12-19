@@ -6,6 +6,7 @@ body{margin:0;background:#fff}
 :where(.page) :where(ul){list-style:none}
 .page img,.page svg{display:block}
 .page p{text-wrap:pretty}
+.nb{white-space:nowrap}
 .page h1,.page h2,.page h3{font-weight:800;letter-spacing:-.035em;word-spacing:.07em;text-wrap:balance}
 .page h1{font-size:clamp(42px,6.2vw,88px);line-height:1}
 .page h2{font-size:clamp(38px,5.6vw,78px);line-height:1.02}
@@ -246,6 +247,8 @@ section{scroll-margin-top:76px}
 .cv{padding-block:clamp(28px,4.4vw,64px) clamp(64px,8.5vw,120px)}
 .role{margin-top:20px;font-size:clamp(20px,1.9vw,26px);line-height:1.35;font-weight:700;letter-spacing:-.02em}
 .facts{display:flex;flex-wrap:wrap;gap:4px 30px;margin-top:14px;color:var(--soft)}
+/* The font draws 0x as a multiplication sign. */
+.cv a[href*="/0xItami"]{font-variant-ligatures:none}
 .cv .btn{margin-top:30px}
 .cv p a{display:inline-block;max-width:100%;overflow-wrap:anywhere}
 .cv section{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px clamp(32px,5.4vw,80px);margin-top:clamp(36px,4.4vw,60px);padding-top:clamp(24px,2.6vw,36px);border-top:2px solid var(--ink)}
@@ -257,6 +260,7 @@ section{scroll-margin-top:76px}
 .jobs-list li:last-child{padding-bottom:0;border-bottom:0}
 .jobs-list p{grid-column:1/-1;font-size:17px;color:var(--soft)}
 .jobs-list .post{color:var(--ink);font-weight:700}
+@media screen and (max-width:560px){[aria-labelledby="education"] li{grid-template-columns:minmax(0,1fr)}[aria-labelledby="education"] .pill{justify-self:start}}
 .pill,.skills li{padding:5px 13px;border:1.5px solid var(--ink);border-radius:999px;font-size:15px;line-height:1.6;font-weight:700;white-space:nowrap}
 .skills{display:grid;gap:26px}
 .skills h3{margin-bottom:12px}
@@ -295,6 +299,8 @@ section{scroll-margin-top:76px}
 .sheet .jobs-list li:first-child{padding-top:0}
 .sheet .jobs-list li:last-child{padding-bottom:0}
 .sheet .jobs-list p{font-size:9.6pt}
+.sheet [aria-labelledby="education"] li{grid-template-columns:auto 1fr}
+.sheet [aria-labelledby="education"] .pill{justify-self:start}
 .sheet .pill,.sheet .skills li{padding:1pt 7pt;border-width:.8pt;font-size:8.4pt}
 .sheet .skills{gap:8pt}
 .sheet .skills>div{break-inside:avoid}

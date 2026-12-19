@@ -9,7 +9,7 @@
     "utc_offset": "+01:00",
     "github": "https://github.com/0xItami",
     "website": "https://delightiworima.xyz/",
-    "open_to": ["Full-time remote roles", "Contracts", "Monthly support"],
+    "open_to": ["Remote contracts, part-time or full-time", "Monthly support"],
     "summary": "Backend engineer with payment systems built for more than ten businesses, trading systems on Solana and TRON, and the smart contracts and APIs around them."
   },
   "experience": [
@@ -34,6 +34,6 @@
     "data": ["PostgreSQL", "MySQL", "Redis", "SQLAlchemy", "Migrations"]
   },
   "education": [
-    { "institution": "Ahmadu Bello University, Zaria", "programme": "B.Eng. Computer Engineering", "status": "Completed" }
+    { "institution": "Ahmadu Bello University, Zaria", "programme": "B.Eng. Computer Engineering", "status": "In progress, expected 2027" }
   ]
 }
