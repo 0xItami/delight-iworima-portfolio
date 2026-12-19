@@ -1,6 +1,6 @@
 # Delight Iworima, portfolio
 
-The site at [delight-iworima.netlify.app](https://delight-iworima.netlify.app/).
+The site at [delightiworima.xyz](https://delightiworima.xyz/).
 
 | File | What it is |
 | --- | --- |

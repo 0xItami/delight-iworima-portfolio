@@ -5,6 +5,7 @@ body{margin:0;background:#fff}
 :where(.page) :where(h1,h2,h3,p,ul,dl,dd){margin:0;padding:0}
 :where(.page) :where(ul){list-style:none}
 .page img,.page svg{display:block}
+.page p{text-wrap:pretty}
 .page h1,.page h2,.page h3{font-weight:800;letter-spacing:-.035em;word-spacing:.07em;text-wrap:balance}
 .page h1{font-size:clamp(42px,6.2vw,88px);line-height:1}
 .page h2{font-size:clamp(38px,5.6vw,78px);line-height:1.02}
@@ -286,7 +287,7 @@ section{scroll-margin-top:76px}
 .sheet h1{font-size:27pt}
 .sheet .role{margin-top:5pt;font-size:12.5pt}
 .sheet .facts{margin-top:4pt;gap:0 16pt}
-.sheet .cv section{grid-template-columns:30mm minmax(0,1fr);gap:0 8mm;margin-top:12pt;padding-top:9pt;border-top-width:1.2pt}
+.sheet .cv section{grid-template-columns:minmax(0,1fr);gap:6pt;margin-top:12pt;padding-top:9pt;border-top-width:1.2pt}
 .sheet h2{font-size:13pt;line-height:1.2;letter-spacing:-.02em}
 .sheet .cv .sum{font-size:10pt;line-height:1.45}
 .sheet li h3,.sheet .skills h3{font-size:11pt;letter-spacing:-.015em}

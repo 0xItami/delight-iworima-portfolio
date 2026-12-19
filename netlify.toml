@@ -44,3 +44,33 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=86400, must-revalidate"
+
+[[redirects]]
+  from = "/about.html"
+  to = "/#about"
+  status = 301
+
+[[redirects]]
+  from = "/hobbies.html"
+  to = "/#about"
+  status = 301
+
+[[redirects]]
+  from = "/projects.html"
+  to = "/#work"
+  status = 301
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/#contact"
+  status = 301
+
+[[redirects]]
+  from = "/skills.html"
+  to = "/cv.html#skills"
+  status = 301
+
+[[redirects]]
+  from = "/education.html"
+  to = "/cv.html#education"
+  status = 301

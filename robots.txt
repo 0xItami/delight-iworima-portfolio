@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://delight-iworima.netlify.app/sitemap.xml
+Sitemap: https://delightiworima.xyz/sitemap.xml
